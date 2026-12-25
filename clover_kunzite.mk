@@ -12,12 +12,12 @@ CLOVER_MAINTAINER := Kleidione
 TARGET_CALL_RECORDING_SUPPORTED := true
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/clover/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from kunzite device
 $(call inherit-product, device/xiaomi/kunzite/device.mk)
 
-PRODUCT_NAME := clover_kunzite
+PRODUCT_NAME := lineage_kunzite
 PRODUCT_DEVICE := kunzite
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
@@ -33,3 +33,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+TARGET_PROVIDES_WFD := true
