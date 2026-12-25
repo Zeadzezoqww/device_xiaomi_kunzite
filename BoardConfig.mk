@@ -97,9 +97,9 @@ BOARD_KERNEL_CMDLINE := \
     erofs.reserved_pages=64 \
     bootconfig \
     sysctl.kernel.firmware_config.force_sysfs_fallback=1 \
-    swinfo.fingerprint=$(CLOVER_VERSION) \
-    mtdoops.fingerprint=$(CLOVER_VERSION) \
-    bootmonitor.fingerprint=$(CLOVER_VERSION)
+    swinfo.fingerprint=$(LINEAGE_VERSION) \
+    mtdoops.fingerprint=$(LINEAGE_VERSION) \
+    bootmonitor.fingerprint=$(LINEAGE_VERSION)
 
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
